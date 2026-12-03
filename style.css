@@ -36,6 +36,10 @@ p {
   color: rgb(229, 184, 124);
   font-weight: bold;
 }
+.p-edit{
+ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  
+}
 h1 {
   color: white;
   font-weight: bold;
@@ -88,6 +92,22 @@ i {
   padding: 5px;
   background-color: #434549;
   margin-top: none;
+}
+ .fb-edit{
+background-color: blue;
+}
+.fx-edit{
+  background-color: black;
+  color: white;
+}
+.i-edit{
+  color: white;
+   background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+}
+.li-edit{
+  color: white;
+  background-color: rgb(55, 55, 187);
 }
 hr {
   background-color: red !important;
